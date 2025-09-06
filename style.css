@@ -1,0 +1,26 @@
+.titulo {
+    color: rgb(187, 128, 2);
+    text-align: center;
+    font-size: 60px;
+    height: 0,500px;
+}
+.Subtitulo {
+    font-family: 'Montserrat' , sans-serif;
+    text-align: center;
+    font-size: 40px;
+    
+}
+.descrição {
+    font-family: 'open sans', sans-serif;
+    width: 100%;
+    font-size: 20px;
+    text-align: center  ;
+}
+.imagem2 {
+    text-align: center;
+    width: '300';
+    height: '200';   
+}
+body {
+    background-color: #d3d3d3;
+}
